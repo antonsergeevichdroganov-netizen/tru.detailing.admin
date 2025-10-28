@@ -1,0 +1,48 @@
+[
+  {
+    "id": "1dce3892-60f9-4528-8dd1-136361a5c6bc",
+    "serviceId": "wash-basic",
+    "serviceTitle": "Мойка кузова — базовая",
+    "date": "2025-10-31",
+    "time": "13:00",
+    "payment": "cash",
+    "createdAt": "2025-10-25T17:30:21.422Z",
+    "userId": "eda97218-e9e6-4c73-9133-9a129df9c26f"
+  },
+  {
+    "id": "d43b8e8d-4283-44a9-b620-f18887ac0f2d",
+    "serviceId": "wash-premium",
+    "serviceTitle": "Мойка кузова — премиум",
+    "date": "2025-10-27",
+    "time": "10:00",
+    "payment": "card",
+    "createdAt": "2025-10-26T06:39:24.730Z",
+    "durationMinutes": 45,
+    "endTime": "10:45",
+    "userId": "1761473795633"
+  },
+  {
+    "id": "89aeae2d-d928-4637-ae8f-5d2d58f7207d",
+    "serviceId": "ceramic",
+    "serviceTitle": "Керамическое покрытие",
+    "date": "2025-10-27",
+    "time": "14:00",
+    "payment": "qr",
+    "createdAt": "2025-10-26T10:26:35.961Z",
+    "durationMinutes": 180,
+    "endTime": "17:00",
+    "userId": "1761474364099"
+  },
+  {
+    "id": "3a04581a-b616-4f36-8b32-6aaa8d94c23b",
+    "serviceId": "polish",
+    "serviceTitle": "Полировка кузова",
+    "date": "2025-10-27",
+    "time": "12:00",
+    "payment": "card",
+    "createdAt": "2025-10-26T12:53:48.575Z",
+    "durationMinutes": 120,
+    "endTime": "14:00",
+    "userId": "1761483190655"
+  }
+]
